@@ -1,0 +1,162 @@
+{
+  "heading": "Reflexive Pronouns",
+  "topics": [
+    {
+      "heading": "Reflexive Pronouns",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "He made the sandwich by ________.",
+    "options": [{ "text": "herself" }, { "text": "himself" }, { "text": "yourself" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "They cleaned the room all by ________.",
+    "options": [{ "text": "themselves" }, { "text": "ourselves" }, { "text": "itself" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "\"Themselves\" is used when talking about one person.",
+    "options": [{ "text": "True" }, { "text": "False" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "She wrote a story about ________.",
+    "options": [{ "text": "himself" }, { "text": "yourself" }, { "text": "herself" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "\"Myself\" is used when you do something to yourself.",
+    "options": [{ "text": "True" }, { "text": "False" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "The dog played with ________ in the yard.",
+    "options": [{ "text": "himself" }, { "text": "itself" }, { "text": "herself" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "\"Herself\" is used for a boy.",
+    "options": [{ "text": "True" }, { "text": "False" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "I taught ________ to ride a bike.",
+    "options": [{ "text": "himself" }, { "text": "myself" }, { "text": "herself" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "He can tie his shoes by ________.",
+    "options": [{ "text": "himself" }, { "text": "themself" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "You should take care of ________.",
+    "options": [{ "text": "herself" }, { "text": "himself" }, { "text": "yourself" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "We had a great time by ________.",
+    "options": [{ "text": "ourself" }, { "text": "ourselves" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "The cat licked ________ clean.",
+    "options": [{ "text": "itself" }, { "text": "himself" }, { "text": "herself" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "We enjoyed ________ at the park.",
+    "options": [{ "text": "herself" }, { "text": "ourselves" }, { "text": "himself" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "The bird hurt ________ when it flew into the window.",
+    "options": [{ "text": "itselves" }, { "text": "itself" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "She likes to read books by ________.",
+    "options": [{ "text": "herself" }, { "text": "himself" }, { "text": "myself" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "The boy can dress ________.",
+    "options": [{ "text": "myself" }, { "text": "himself" }, { "text": "herself" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "You should be careful by ________.",
+    "options": [{ "text": "ourself" }, { "text": "yourself" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "The kids made lunch for ________.",
+    "options": [{ "text": "themselves" }, { "text": "herself" }, { "text": "myself" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "He read the book all by ________.",
+    "options": [{ "text": "herself" }, { "text": "himself" }, { "text": "myself" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "I can do it by ________.",
+    "options": [{ "text": "herself" }, { "text": "myself" }, { "text": "himself" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word gap mean?",
+    "options": [
+      { "text": "A large piece of land" },
+      { "text": "A space or opening between two things" },
+      { "text": "A small amount of food" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "The word squeeze means:",
+    "options": [
+      { "text": "To pull something gently" },
+      { "text": "To press something firmly" },
+      { "text": "To stretch something wide" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "Choose the correct sentence using cranny.",
+    "options": [
+      { "text": "The bird hid its nest in the cranny of the tree." },
+      { "text": "The cranny was full of flowers and sunlight." },
+      { "text": "The cranny is a type of large mountain." }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
